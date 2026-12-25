@@ -62,6 +62,4 @@ One-year professional training programme covering software engineering and AI, w
 
 ---
 
-I'm interested in junior software development opportunities where I can contribute to real projects, learn from experienced engineers, and grow into a dependable software developer.
-
 **Based in Berlin, Germany.**
