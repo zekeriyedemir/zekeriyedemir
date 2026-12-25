@@ -6,8 +6,6 @@ I'm a software engineering trainee at **WBS Coding School** in Berlin, building 
 
 I enjoy turning ideas into working software — designing user interfaces, building backend services, integrating databases, and experimenting with AI-powered developer tools. I'm currently developing my skills in **TypeScript, JavaScript, Python, and C#/.NET**.
 
-**I'm looking for a mandatory software development internship in Berlin from 29 January 2027.** The required placement is 8 weeks, and I'm open to a longer internship.
-
 [LinkedIn](https://www.linkedin.com/in/zekeriye-demirkiran-9982203a9) · [All public repositories](https://github.com/zekeriyedemir?tab=repositories)
 
 ---
