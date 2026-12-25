@@ -51,7 +51,7 @@ An AI-powered SaaS prototype that turns lead CSV data into personalized email op
 **WBS Coding School — Software Engineering & AI**  
 Berlin, Germany · March 2026 – present
 
-One-year professional training programme covering software engineering and AI, with practical project work and a mandatory internship.
+One-year professional training programme covering software engineering and AI, with practical project work.
 
 ## Languages
 
